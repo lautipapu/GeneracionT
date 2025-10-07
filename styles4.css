@@ -1,0 +1,70 @@
+/* 1 */
+#especial { background-color: lightblue; }
+div#especial { background-color: lightgreen; }
+body > #especial { background-color: lightpink; }
+*[id="especial"] { background-color: lightyellow; }
+#especial.special { background-color: lightgray; }
+
+/* 2 */
+.lista-items li:nth-child(even) { background-color: #ff0000; }
+
+/* 3 */
+p:first-letter { font-size: 2em; color: red; }
+h1::after { content: " ✨"; color: gold; }
+
+/* 5 */
+.destacado { color: darkorange; }
+
+/* 6 */
+section p:first-of-type { font-weight: bold; }
+
+/* 7 */
+div > div { border: 2px solid #333; padding: 5px; }
+
+/* 8 */
+ol li:last-child { font-size: 1.2em; }
+
+/* 9 */
+a:not([target="_blank"]) { text-decoration: underline; }
+
+/* 10 */
+article p { line-height: 1.8; }
+
+/* 11 */
+h2 span { color: teal; }
+
+/* 12 */
+img[alt] { border: 3px solid #666; }
+
+/* 13 */
+ul.lista-desordenada li:nth-child(3) { font-style: italic; }
+
+/* 14 */
+table tr:nth-child(odd) { background-color: #b10e0e; }
+
+/* 15 */
+div[class~="clase1"][class~="clase2"], div[class*=" "] { box-shadow: 2px 2px 10px rgba(0,0,0,0.3); }
+
+/* 16 */
+button:hover { background-color: #4CAF50; color: white; cursor: pointer; }
+
+/* 17 */
+form input[type="text"] { border: 2px solid #333; padding: 5px; }
+
+/* 18 */
+h3 + p { color: purple; }
+
+/* 19 */
+a:visited { opacity: 0.6; }
+
+/* 20 */
+p strong { color: crimson; }
+
+/* 21 */
+input:disabled { background-color: #ccc; color: #666; }
+
+/* 22 */
+nav li { margin-right: 15px; }
+
+/* 23 */
+[class*="importante"] { font-weight: bold; color: darkred; }

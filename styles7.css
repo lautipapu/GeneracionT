@@ -1,0 +1,77 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 10px;
+  }
+  
+  /* 1 */
+  .grid-basic {
+    display: grid;
+    grid-template-columns: 100px 100px;
+    grid-template-rows: 100px 100px;
+    gap: 10px;
+  }
+  .grid-basic .item {
+    background-color: #2a9d8f;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  /* 2 */
+  .grid-areas {
+    display: grid;
+    grid-template-areas:
+      "header header"
+      "sidebar content"
+      "footer footer";
+    grid-template-columns: 150px 1fr;
+    grid-template-rows: 50px 200px 50px;
+    gap: 10px;
+  }
+  .grid-areas header { grid-area: header; background-color: #e76f51; color:white; display:flex; justify-content:center; align-items:center; }
+  .grid-areas aside { grid-area: sidebar; background-color: #264653; color:white; display:flex; justify-content:center; align-items:center; }
+  .grid-areas main { grid-area: content; background-color: #2a9d8f; color:white; display:flex; justify-content:center; align-items:center; }
+  .grid-areas footer { grid-area: footer; background-color: #f4a261; color:white; display:flex; justify-content:center; align-items:center; }
+  
+  /* 3 */
+  .grid-gap {
+    display: grid;
+    grid-template-columns: repeat(2, 100px);
+    grid-template-rows: repeat(2, 100px);
+    gap: 20px;
+    justify-items: center;
+    align-items: center;
+  }
+  .grid-gap .item {
+    background-color: #e9c46a;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    width: 80px;
+    height: 80px;
+  }
+  .grid-gap .special {
+    justify-self: end;
+    align-self: start;
+  }
+  
+  /* 4 */
+  .grid-advanced {
+    display: grid;
+    grid-template-columns: repeat(3, 100px);
+    grid-template-rows: 100px 100px;
+    gap: 10px;
+  }
+  .grid-advanced .item {
+    background-color: #264653;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+  }
+  .grid-advanced .span2 {
+    grid-column: span 2;
+    background-color: #2a9d8f;
+  }
+  

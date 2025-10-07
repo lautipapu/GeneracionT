@@ -1,0 +1,82 @@
+/* 1 */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    background-color: #f9f9f9;
+  }
+  
+  /* 2 */
+  h1 {
+    text-align: center;
+    color: #264653;
+  }
+  
+  /* 3 */
+  form {
+    max-width: 600px;
+    margin: 0 auto;
+    background-color: #fff;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 2px 2px 10px rgba(0,0,0,0.2);
+  }
+  
+  /* 4 */
+  fieldset {
+    border: 2px solid #2a9d8f;
+    margin-bottom: 15px;
+    padding: 15px;
+    border-radius: 5px;
+  }
+  
+  /* 5 */
+  legend {
+    font-weight: bold;
+    color: #264653;
+    padding: 0 10px;
+  }
+  
+  /* 6 */
+  label {
+    display: block;
+    margin-bottom: 5px;
+    margin-top: 10px;
+  }
+  
+  /* 7 */
+  input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+  }
+  
+  /* 8 */
+  button {
+    background-color: #2a9d8f;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 10px;
+  }
+  
+  /* 9 */
+  button:hover {
+    background-color: #21867a;
+  }
+  
+  /* 10 */
+  input:invalid {
+    border-color: red;
+  }
+  
+  /* 11 */
+  textarea:focus, input:focus, select:focus {
+    border-color: #e76f51;
+    outline: none;
+  }
+  

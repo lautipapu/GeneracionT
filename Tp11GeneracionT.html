@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TP Fases 1 a 5 - Teoría JS</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #ffffff;
+            color: #000000;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        h1, h2 {
+            color: #003366;
+        }
+        pre {
+            background-color: #f0f0f0;
+            padding: 10px;
+            border-radius: 5px;
+            overflow-x: auto;
+        }
+        code {
+            color: #990000;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>TP Fase 1: Teoría — Coerción, tipos, variables, operadores</h1>
+
+    <h2>Ejercicios de coerción y conversión implícita</h2>
+    <pre><code>console.log("5" + 3); // "53"</code></pre>
+    <pre><code>console.log("5" - 3); // 2</code></pre>
+    <pre><code>console.log(true + 1); // 2</code></pre>
+    <pre><code>console.log(null + 5); // 5</code></pre>
+    <pre><code>console.log(undefined + 1); // NaN</code></pre>
+
+    <h2>Conversión para sumar correctamente</h2>
+    <pre><code>Number("15") + 30; // 45</code></pre>
+    <pre><code>Number(true); // 1
+Number(false); // 0</code></pre>
+
+    <h2>Variable a con console.log</h2>
+    <pre><code>let a = console.log("jorge"); // undefined</code></pre>
+
+    <h2>Tipos de operadores</h2>
+    <ul>
+        <li>Aritméticos: + - * / %</li>
+        <li>Lógicos: && || !</li>
+        <li>Relacionales: == === != !== &gt; &lt; &gt;= &lt;=</li>
+        <li>Asignación: = += -= *= /=</li>
+    </ul>
+
+    <h2>While infinito</h2>
+    <pre><code>while(true) {
+    console.log("el resultado es:");
+}
+// console.log(3); nunca se ejecuta</code></pre>
+
+    <hr>
+
+    <h1>TP Fase 2: Estructuras de control — if / else / else if</h1>
+
+    <h2>Ejercicio 1: Semáforo</h2>
+    <pre><code>
+function semaforo(color) {
+    if (color === "verde") return "Avanzar";
+    else if (color === "amarillo") return "Precaución";
+    else if (color === "rojo") return "Detenerse";
+    else return "Color no reconocido";
+}
+</code></pre>
+
+    <h2>Ejercicio 2: Temperatura</h2>
+    <pre><code>
+function temperaturaMensaje(temp) {
+    if (temp &lt; 0) return "Frío extremo";
+    else if (temp &lt;= 15) return "Frío";
+    else if (temp &lt;= 30) return "Agradable";
+    else return "Calor";
+}
+</code></pre>
+
+    <h2>Ejercicio 3: Edad prolija</h2>
+    <pre><code>
+if (edad &gt;= 18 &amp;&amp; edad &lt; 65 &amp;&amp; edad % 2 === 0) {
+    console.log("Sos un adulto par");
+} else if (edad &lt; 18 &amp;&amp; edad % 2 !== 0) {
+    console.log("Sos un menor impar");
+}
+</code></pre>
+
+    <h2>Ejercicio 4: Saludo según hora</h2>
+    <pre><code>
+function saludoPersonalizado() {
+    const d = new Date();
+    const hora = d.getHours();
+    if (hora &gt;= 6 &amp;&amp; hora &lt;= 12) return "Buen día";
+    else if (hora &gt;= 13 &amp;&amp; hora &lt;= 19) return "Buenas tardes";
+    else return "Buenas noches";
+}
+</code></pre>
+
+    <hr>
+
+    <h1>TP Fase 3: While, contadores y acumuladores</h1>
+
+    <h2>Ejercicio 1: 10 números aleatorios y promedio</h2>
+    <pre><code>
+let sumaF3 = 0;
+for (let i = 0; i &lt; 10; i++) {
+    let num = Math.floor(Math.random() * 100) + 1;
+    console.log("Número generado:", num);
+    sumaF3 += num;
+}
+let promedioF3 = sumaF3 / 10;
+console.log("Promedio:", promedioF3);
+</code></pre>
+
+    <h2>Ejercicio 2: Contador de frases hasta "FIN"</h2>
+    <pre><code>
+let contadorF3 = 0;
+let fraseF3;
+while (true) {
+    fraseF3 = prompt("Ingrese una frase (FIN para terminar):");
+    if (fraseF3 === "FIN") break;
+    contadorF3++;
+}
+console.log("Cantidad de frases ingresadas:", contadorF3);
+</code></pre>
+
+    <h2>Ejercicio 3: Cargador de energía</h2>
+    <pre><code>
+let energiaF3 = 0;
+let ciclosF3 = 0;
+while (energiaF3 &lt; 100) {
+    energiaF3 += Math.floor(Math.random() * 10) + 1;
+    ciclosF3++;
+}
+console.log("Valor final de energía:", energiaF3);
+console.log("Cantidad de ciclos:", ciclosF3);
+</code></pre>
+
+    <h2>Ejercicio 4: Loop anidado 3x3</h2>
+    <pre><code>
+let filaF3 = 0;
+while (filaF3 &lt; 3) {
+    let colF3 = 0;
+    while (colF3 &lt; 3) {
+        console.log("Fila:", filaF3, "Columna:", colF3);
+        colF3++;
+    }
+    filaF3++;
+}
+</code></pre>
+
+    <hr>
+
+    <h1>TP Fase 4: For e iteración de arrays</h1>
+
+    <h2>Ejercicio 1: Recorrer temperaturas y contar mayores a 25</h2>
+    <pre><code>
+const temperaturasF4 = [25,30,10,3,9,20,22,15,18,20,22];
+let contadorF4 = 0;
+for (let i = 0; i &lt; temperaturasF4.length; i++) {
+    console.log("Temperatura:", temperaturasF4[i]);
+    if (temperaturasF4[i] &gt; 25) contadorF4++;
+}
+console.log("Cantidad de temperaturas mayores a 25:", contadorF4);
+</code></pre>
+
+    <h2>Ejercicio 2: Mostrar días con sus temperaturas</h2>
+    <pre><code>
+const diasF4 = ["Lunes","Martes","Miércoles","Jueves","Viernes","Sábado","Domingo"];
+const tempDiasF4 = [22,25,20,18,30,28,26];
+for (let i = 0; i &lt; diasF4.length; i++) {
+    console.log(diasF4[i] + ": " + tempDiasF4[i] + "°C");
+}
+</code></pre>
+
+    <h2>Ejercicio 3: Sumar 3 arrays con loops anidados</h2>
+    <pre><code>
+const array1F4 = [56,4,3];
+const array2F4 = [4,33,64];
+const array3F4 = [7,-23,9];
+const arraysF4 = [array1F4,array2F4,array3F4];
+let totalF4 = 0;
+for (let i = 0; i &lt; arraysF4.length; i++) {
+    for (let j = 0; j &lt; arraysF4[i].length; j++) {
+        totalF4 += arraysF4[i][j];
+    }
+}
+console.log("Suma total de los arrays:", totalF4);
+</code></pre>
+
+    <hr>
+
+    <h1>TP Fase 5: Funciones</h1>
+
+    <h2>Ejercicio 1: Convertir °C a °F y viceversa</h2>
+    <pre><code>
+function celsiusAFahrenheit(c) {
+    return (c * 9/5) + 32;
+}
+function fahrenheitACelsius(f) {
+    return (f - 32) * 5/9;
+}
+console.log("0°C =", celsiusAFahrenheit(0), "°F");
+console.log("100°F =", fahrenheitACelsius(100), "°C");
+</code></pre>
+
+    <h2>Ejercicio 2: Promedio de un array</h2>
+    <pre><code>
+function promedioArray(arr) {
+    let suma = 0;
+    for (let i = 0; i &lt; arr.length; i++) suma += arr[i];
+    return suma / arr.length;
+}
+console.log(promedioArray([10,20,30,40]));
+</code></pre>
+
+    <h2>Ejercicio 3: Buscar valor en un array</h2>
+    <pre><code>
+function buscarValor(arr, valor) {
+    return arr.includes(valor);
+}
+console.log(buscarValor([5,10,15],10)); // true
+console.log(buscarValor([5,10,15],7));  // false
+</code></pre>
+
+    <h2>Ejercicio 4: Mensaje con nombre y edad</h2>
+    <pre><code>
+function saludar(nombre, edad) {
+    return "Hola, " + nombre + ". Tenés " + edad + " años.";
+}
+console.log(saludar("Juan",25));
+</code></pre>
+
+    <h2>Ejercicio 5: Mostrar nombre principal y apodos</h2>
+    <pre><code>
+function mostrarNombres(nombrePrincipal, ...apodos) {
+    console.log("Nombre: " + nombrePrincipal + " - Apodos: " + apodos.join(", "));
+}
+mostrarNombres("Martina","La Colo","Tin","Marty");
+</code></pre>
+
+</body>
+</html>
